@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 84% 4%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 8%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 47% 8%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 222 84% 4%;
+    --secondary: 258 90% 66%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 72%;
+    --accent: 188 94% 43%;
+    --accent-foreground: 222 84% 4%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 217 91% 60%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background font-inter text-foreground antialiased;
+    background:
+      linear-gradient(115deg, rgba(59, 130, 246, 0.16), transparent 34%),
+      linear-gradient(245deg, rgba(139, 92, 246, 0.14), transparent 38%),
+      linear-gradient(180deg, rgba(6, 182, 212, 0.08), transparent 42%),
+      #030712;
+  }
+
+  ::selection {
+    color: #030712;
+    background: #06b6d4;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply border border-white/[0.075] bg-white/[0.04] shadow-2xl shadow-black/20 backdrop-blur-2xl;
+  }
+
+  .section-shell {
+    @apply container relative z-10 py-20 md:py-28;
+  }
+
+  .section-eyebrow {
+    @apply mb-4 inline-flex items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.04] px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-cyan-200/90;
+  }
+
+  .heading-xl {
+    @apply font-sans text-balance text-[2.45rem] font-bold leading-[1.05] tracking-normal text-slate-50 md:text-[3.2rem] lg:text-[3.85rem];
+  }
+
+  .heading-lg {
+    @apply font-sans text-balance text-[1.85rem] font-bold leading-[1.1] tracking-normal text-slate-50 md:text-[2.55rem];
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-blue-300 via-cyan-200 to-violet-300 bg-clip-text text-transparent;
+  }
+
+  .animated-grid {
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+}

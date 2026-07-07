@@ -1,0 +1,56 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="126" y1="50" x2="1074" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#030712"/>
+      <stop offset="0.5" stop-color="#07111F"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0F172A"/>
+      <stop offset="0.5" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#020617"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="blur" x="-80" y="-80" width="1360" height="835" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <ellipse cx="906" cy="154" rx="270" ry="190" fill="#8B5CF6" fill-opacity=".18" filter="url(#blur)"/>
+  <ellipse cx="296" cy="520" rx="250" ry="176" fill="#3B82F6" fill-opacity=".14" filter="url(#blur)"/>
+  <ellipse cx="640" cy="374" rx="170" ry="120" fill="#06B6D4" fill-opacity=".1" filter="url(#blur)"/>
+
+  <rect x="264" y="104" width="672" height="470" rx="26" fill="#08111F" stroke="white" stroke-opacity=".06"/>
+  <rect x="322" y="116" width="516" height="446" rx="18" fill="url(#cover)" stroke="#E2E8F0" stroke-opacity=".08"/>
+  <rect x="294" y="116" width="34" height="446" rx="10" fill="url(#spine)"/>
+  <rect x="332" y="126" width="496" height="426" rx="14" fill="none" stroke="url(#foil)" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <path d="M374 198C438 154 526 136 602 136C692 136 774 162 816 214" stroke="url(#foil)" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/>
+  <path d="M360 462C426 506 514 526 596 526C688 526 770 500 812 450" stroke="url(#foil)" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="598" cy="308" r="110" fill="#111827" fill-opacity=".88" stroke="url(#foil)" stroke-opacity=".16"/>
+  <circle cx="598" cy="308" r="74" fill="#0B1220" stroke="#67E8F9" stroke-opacity=".2"/>
+  <path d="M598 244V372M534 308H662" stroke="#67E8F9" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="598" cy="308" r="22" fill="url(#foil)" fill-opacity=".9"/>
+
+  <rect x="402" y="178" width="90" height="10" rx="5" fill="#E2E8F0"/>
+  <rect x="402" y="198" width="156" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="402" y="442" width="204" height="16" rx="8" fill="#F8FAFC"/>
+  <rect x="402" y="468" width="240" height="8" rx="4" fill="#94A3B8"/>
+
+  <rect x="652" y="170" width="110" height="22" rx="11" fill="#06B6D4" fill-opacity=".18"/>
+  <rect x="652" y="204" width="136" height="8" rx="4" fill="#64748B"/>
+  <rect x="652" y="222" width="164" height="8" rx="4" fill="#64748B"/>
+  <rect x="652" y="250" width="96" height="8" rx="4" fill="#64748B"/>
+
+  <text x="370" y="536" fill="#F8FAFC" font-family="Inter, Arial" font-size="24" font-weight="700">Physical AI &amp; Humanoid Robotics</text>
+  <text x="372" y="560" fill="#93C5FD" font-family="Inter, Arial" font-size="12" font-weight="600">Claude Code x Gemini CLI</text>
+  <text x="726" y="536" fill="#67E8F9" font-family="Inter, Arial" font-size="14" font-weight="600">Premium book cover</text>
+</svg>

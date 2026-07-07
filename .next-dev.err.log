@@ -1,0 +1,4 @@
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Next.js can't recognize the exported `runtime` field in "/apple-icon/route", it may be re-exported from another file. The default config will be used instead.
+(node:21720) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
